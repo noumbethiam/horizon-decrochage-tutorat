@@ -93,3 +93,12 @@ Les valeurs manquantes augmentent pour etudiants et tutorat car les valeurs impo
 | base_survie | distance_campus_km très asymétrique (jusqu'à 546 km) | 4679 | Transformée en logarithme (log_distance) | Évite que quelques très grandes distances dominent le modèle. |
 | base_survie | Hypothèse de proportionnalité violée pour la cohorte (test de Schoenfeld, p = 0,039) | 4679 | Modèle stratifié par cohorte | Correction exigée par le cahier ; les autres HR sont inchangés et le nouveau test ne montre aucune violation. |
 | base_survie | Temps mesuré en semaines entières : beaucoup d'ex aequo | 4679 | Méthode d'Efron (par défaut dans lifelines) | Méthode standard pour gérer les temps égaux ; limite à citer dans le rapport. |
+
+## Décisions d'analyse : DAG et temps immortel (CA-01)
+
+1. **Variables d'ajustement** : d'après le DAG, les caractéristiques de départ et les difficultés précoces (absences, notes, connexions) sont des facteurs de confusion. nb_seances est exclue, car elle est mesurée après le début du tutorat.
+2. **Choix du landmark** : semaine 8, car 68,4 % des tutorats ont commencé à cette date (851 sur 1245) et 99,5 % avant la semaine 12.
+3. **Population du landmark** : étudiants encore à risque après la semaine 8 (T > 8), soit 4320. Les 8 tutorés sans semaine de début encore à risque sont retirés, car on ne peut pas les classer : il reste 4312 étudiants. Table enregistrée dans data/processed/base_landmark8.csv.
+4. **Groupe tutoré du landmark** : tutorat commencé au plus tard en semaine 8, soit 773 étudiants. Les 389 tutorés après la semaine 8 sont comptés comme non tutorés : limite, testée avec un landmark à la semaine 12 (CA-05).
+5. **Covariable dépendante du temps** : en_tutorat vaut 0 avant la semaine de début du tutorat et 1 ensuite (format début-fin construit à partir de periode_personne.csv). Les 10 tutorés sans semaine de début restent à 0.
+6. **Résultat de contrôle** : HR naïf 0,67, contre 1,00 (dépendant du temps) et 0,97 (landmark). L'analyse naïve est biaisée par le temps immortel et ne doit pas être utilisée.
