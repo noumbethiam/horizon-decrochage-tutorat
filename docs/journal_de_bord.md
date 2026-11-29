@@ -79,3 +79,25 @@
 - Aucun
 
 **Heures** : Environ 3h
+
+## 29/11/2026
+
+**Fait**
+- SV-02 : modèle de Cox multivarié sur 4679 étudiants (1350 décrochages). Facteurs associés à un risque plus élevé : emploi parallèle (HR 1,77), âge, distance. Associés à un risque plus faible : note du bac (HR 0,84 par point), boursier (HR 0,77), filière Gestion. C-index 0,64. Violation de la proportionnalité pour la cohorte, corrigée par stratification.
+- CA-01 : DAG construit. Biais du temps immortel démontré : HR naïf 0,67, contre 1,00 avec covariable dépendante du temps et 0,97 en landmark semaine 8. Table base_landmark8.csv créée.
+- GP-04 : burndown du sprint 1, revue et rétrospective (point d'étape avec l'enseignant à compléter).
+- GP-05 : planification du sprint 2.
+- DA-01 : document d'audit qualité ajouté (docs/audit_qualite.md), commit et carte Trello complétés.
+- SV-03 commencée : scikit-survival 0.28.0 installé, notebook 04_ml_survie.ipynb créé.
+- Nouveaux notebooks : 00_gestion_projet, 03_survie, 04_ml_survie, 05_causal.
+
+**Prévu**
+- Terminer SV-03 : Random Survival Forest, entraînement sur 2024, test sur 2025, C-index.
+- Puis SV-04, CA-02, CA-03.
+
+**Blocages et erreurs**
+- Je me suis perdue entre plusieurs commits donnés à la suite. Solution : une seule étape à la fois.
+- Le fichier audit_qualite.md a été écrasé par une seule ligne, puis corrigé.
+- La carte DA-01 n'avait ni description ni commit : les dates ont été retrouvées dans l'historique Trello, puis la carte a été complétée.
+
+**Heures** : de 16 h 15 à 19 h 28, soit 3 h 13 .
