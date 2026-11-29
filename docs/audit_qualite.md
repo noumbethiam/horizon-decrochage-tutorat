@@ -1,0 +1,1 @@
+Audit réalisé du 18/11 au 21/11/2026, avant et pendant le nettoyage. Document de synthèse enregistré dans le dépôt le 29/11/2026.
