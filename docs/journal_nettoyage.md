@@ -82,3 +82,14 @@ Les valeurs manquantes augmentent pour etudiants et tutorat car les valeurs impo
 5. **Tutorat** : 1255 étudiants tutorés. 15 ont un tutorat qui commence 2 à 4 semaines après T (colonne tutorat_apres_T). Parmi eux, 9 abandons déclarés commencent le tutorat après leur dernière activité : incohérence entre tables, lignes conservées. Les 6 autres sont restés inscrits mais silencieux.
 6. **nb_seances** non incluse dans la base : c'est une variable mesurée après le début du tutorat (risque de biais du temps immortel). À traiter dans le DAG (CA-01).
 7. **Format période-personne** (periode_personne.csv, 121934 lignes, soit la somme des T) : une ligne par étudiant et par semaine, de 1 à T. La colonne en_tutorat passe à 1 à partir de la semaine de début du tutorat, pour traiter le biais du temps immortel. Sur les 1255 tutorés, 1230 démarrent pendant l'observation, 15 démarrent après T (jamais marqués en tutorat), et 10 n'ont pas de semaine de début (restent à 0).
+
+### Décisions d'analyse : modèle de Cox (SV-02)
+
+| Table | Description | Lignes concernées | Traitement | Justification |
+|---|---|---|---|---|
+| base_survie | Étudiants avec au moins une valeur manquante parmi age (84), note_bac (18), distance_campus_km (25), emploi_parallele (200) | 321 étudiants (dont 90 événements) | Exclus du modèle de Cox uniquement ; conservés dans base_survie.csv | Le modèle de Cox ne gère pas les valeurs manquantes. Analyse sur 4679 étudiants (93,6 %) et 1350 événements. Aucune valeur n'a été inventée. |
+| base_survie | mention_bac non utilisée dans le Cox | 5000 | Variable retirée du modèle | C'est un découpage de note_bac : la mettre en plus ferait compter deux fois la même information. |
+| base_survie | Variables de tutorat non utilisées dans le Cox | 5000 | Variables retirées du modèle | Réservées à l'analyse causale (biais de sélection et du temps immortel). |
+| base_survie | distance_campus_km très asymétrique (jusqu'à 546 km) | 4679 | Transformée en logarithme (log_distance) | Évite que quelques très grandes distances dominent le modèle. |
+| base_survie | Hypothèse de proportionnalité violée pour la cohorte (test de Schoenfeld, p = 0,039) | 4679 | Modèle stratifié par cohorte | Correction exigée par le cahier ; les autres HR sont inchangés et le nouveau test ne montre aucune violation. |
+| base_survie | Temps mesuré en semaines entières : beaucoup d'ex aequo | 4679 | Méthode d'Efron (par défaut dans lifelines) | Méthode standard pour gérer les temps égaux ; limite à citer dans le rapport. |
