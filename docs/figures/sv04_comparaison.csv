@@ -1,0 +1,4 @@
+Modèle,Brier intégré,Brier à 20 semaines,C-index test
+Kaplan-Meier (référence),0.1451,0.1848,0.5
+Cox,0.1371,0.1728,0.6374
+RSF,0.1382,0.1743,0.6351

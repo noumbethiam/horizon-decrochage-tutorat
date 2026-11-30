@@ -102,3 +102,12 @@ Les valeurs manquantes augmentent pour etudiants et tutorat car les valeurs impo
 4. **Groupe tutoré du landmark** : tutorat commencé au plus tard en semaine 8, soit 773 étudiants. Les 389 tutorés après la semaine 8 sont comptés comme non tutorés : limite, testée avec un landmark à la semaine 12 (CA-05).
 5. **Covariable dépendante du temps** : en_tutorat vaut 0 avant la semaine de début du tutorat et 1 ensuite (format début-fin construit à partir de periode_personne.csv). Les 10 tutorés sans semaine de début restent à 0.
 6. **Résultat de contrôle** : HR naïf 0,67, contre 1,00 (dépendant du temps) et 0,97 (landmark). L'analyse naïve est biaisée par le temps immortel et ne doit pas être utilisée.
+
+## Décisions d'analyse : ML de survie et comparaison (SV-03, SV-04)
+
+1. **Données** : mêmes 4679 étudiants et mêmes 10 variables que le modèle de Cox. La cohorte n'est pas une variable du modèle : elle sert à séparer l'entraînement (2024 : 2337 étudiants, 674 événements) et le test (2025 : 2342 étudiants, 676 événements).
+2. **Réglage de la forêt** : min_samples_leaf choisi parmi 15, 30, 60 et 100 avec le score out-of-bag calculé sur 2024 uniquement. La cohorte 2025 n'a servi qu'au test final. Les 4 réglages donnent le même score OOB (0,625) ; 60 est retenu. Graine fixée (random_state = 42).
+3. **Comparaison équitable** : le modèle de Cox a été réentraîné sur 2024 seulement, et les deux modèles sont évalués sur 2025 avec les mêmes fonctions.
+4. **Brier score** : calculé des semaines 2 à 29. La semaine 30 est exclue, car c'est la fin du suivi : la méthode exige des temps strictement inférieurs au dernier temps observé.
+5. **Calibration** : 10 groupes de même taille selon le risque prédit à 20 semaines ; le risque observé de chaque groupe est estimé par Kaplan-Meier, pour tenir compte des censurés.
+6. **Modèle retenu pour le repérage** : Cox. Il est aussi performant que la forêt (C-index 0,637 contre 0,635), mieux calibré et plus simple à expliquer.
