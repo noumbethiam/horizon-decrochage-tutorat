@@ -122,3 +122,10 @@ Les valeurs manquantes augmentent pour etudiants et tutorat car les valeurs impo
 6. **Équilibre** : toutes les différences standardisées sont sous 0,1 après pondération (maximum 0,054).
 7. **Intervalles de confiance** : bootstrap à 200 répétitions, avec le score de propension réestimé à chaque fois (graine 42), car les IC habituels de lifelines sont biaisés avec des poids non entiers.
 8. **Horizon du RMST** : 22 semaines après le landmark (de la semaine 8 à la semaine 30).
+
+## Décisions d'analyse : sensibilité (CA-05)
+
+1. **Une seule fonction** refait toute la chaîne (landmark, score de propension, support commun, IPTW, Cox pondéré). Contrôle : elle redonne exactement le HR principal (0,752).
+2. **Variantes testées** : landmark à la semaine 12, règles des 3 et 5 semaines (colonnes T_k3/E_k3 et T_k5/E_k5), poids tronqués aux 1er et 99e percentiles, ajustement sur les 14 variables dans le Cox pondéré (doublement robuste).
+3. **Intervalles de confiance** des variantes : méthode robuste (sandwich) de lifelines, plus rapide que le bootstrap ; l'IC de référence reste celui du bootstrap (CA-04).
+4. **E-value** : formule de VanderWeele et Ding pour un HR avec un événement fréquent (plus de 15 %), en convertissant d'abord le HR en risque relatif. Valeur de 1,73 pour l'estimation, et de 1,33 pour la borne de l'IC la plus proche de 1.

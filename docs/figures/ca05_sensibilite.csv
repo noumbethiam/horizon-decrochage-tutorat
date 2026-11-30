@@ -1,0 +1,7 @@
+Analyse,Étudiants,Tutorés,HR,IC95_bas,IC95_haut
+"Principale (landmark 8, règle 4 semaines)",3992,721,0.7522,0.6105,0.9267
+Landmark semaine 12,3857,1042,0.6834,0.5622,0.8307
+Règle des 3 semaines,3990,720,0.7592,0.6169,0.9343
+Règle des 5 semaines,3994,723,0.753,0.6112,0.9278
+Poids tronqués (1 % - 99 %),3992,721,0.7844,0.6386,0.9636
+IPTW + ajustement (doublement robuste),3992,721,0.7688,0.6279,0.9413
