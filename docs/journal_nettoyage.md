@@ -111,3 +111,14 @@ Les valeurs manquantes augmentent pour etudiants et tutorat car les valeurs impo
 4. **Brier score** : calculé des semaines 2 à 29. La semaine 30 est exclue, car c'est la fin du suivi : la méthode exige des temps strictement inférieurs au dernier temps observé.
 5. **Calibration** : 10 groupes de même taille selon le risque prédit à 20 semaines ; le risque observé de chaque groupe est estimé par Kaplan-Meier, pour tenir compte des censurés.
 6. **Modèle retenu pour le repérage** : Cox. Il est aussi performant que la forêt (C-index 0,637 contre 0,635), mieux calibré et plus simple à expliquer.
+
+## Décisions d'analyse : effet causal du tutorat (CA-02, CA-03, CA-04)
+
+1. **Difficultés précoces** : connexions (moyenne), devoirs rendus (total) et absences (total) des semaines 1 et 2, choisies car aucun tutorat ne commence avant la semaine 3. Elles sont donc mesurées avant le traitement. Les notes hebdomadaires ne sont pas utilisées, car elles sont souvent vides (semaines sans évaluation).
+2. **Valeurs manquantes** : 279 étudiants du landmark retirés (4312 → 4033), avant la création des indicateurs 0/1, pour ne pas transformer un emploi manquant en « pas d'emploi ».
+3. **Score de propension** : régression logistique sans pénalisation (scikit-learn, C = infini) sur 14 variables. AUC de 0,677.
+4. **Support commun** : scores compris entre 0,037 et 0,616 ; 41 étudiants hors support retirés (4033 → 3992).
+5. **Poids** : IPTW stabilisés (p ÷ score pour les tutorés, (1 − p) ÷ (1 − score) pour les autres). Moyenne 1,00, maximum 4,83 : aucune troncature nécessaire.
+6. **Équilibre** : toutes les différences standardisées sont sous 0,1 après pondération (maximum 0,054).
+7. **Intervalles de confiance** : bootstrap à 200 répétitions, avec le score de propension réestimé à chaque fois (graine 42), car les IC habituels de lifelines sont biaisés avec des poids non entiers.
+8. **Horizon du RMST** : 22 semaines après le landmark (de la semaine 8 à la semaine 30).

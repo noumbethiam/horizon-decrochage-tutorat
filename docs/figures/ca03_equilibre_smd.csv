@@ -1,0 +1,15 @@
+,SMD_avant,SMD_apres
+homme,0.0934,-0.0006
+age,0.1578,0.0197
+boursier_oui,0.1478,-0.0217
+note_bac,-0.3319,0.0471
+log_distance,0.1226,0.0285
+emploi_oui,0.1368,-0.0206
+cohorte_2025,0.0387,0.0132
+connexions_s12,-0.3611,0.0542
+devoirs_s12,-0.312,0.0046
+absences_s12,0.3889,-0.0362
+fil_Droit,0.0424,0.0197
+fil_Gestion,-0.0787,-0.0138
+fil_Génie_civil,-0.0879,0.0273
+fil_Informatique,0.1427,-0.0416
