@@ -1,0 +1,152 @@
+identifiant,donnees,fiche,chiffres_inventes
+HZ52055,"{""identifiant"": ""HZ52055"", ""filiere"": ""Droit"", ""risque_decrochage_avant_semaine_20_pourcent"": 36, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""a 23 ans (moyenne des étudiants : 20)"", ""note au bac de 11.7/20 (moyenne des étudiants : 12.7)""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 6"", ""messages_recents"": []}","Situation : 36% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Âgé de 23 ans, plus jeune que la moyenne.
+- Note au bac de 11.7/20, inférieure à la moyenne.
+
+Messages récents : Aucun message récent.
+
+Suggestion : Proposer un entretien pour aborder les contraintes personnelles et professionnelles.",[]
+HZ69201,"{""identifiant"": ""HZ69201"", ""filiere"": ""Droit"", ""risque_decrochage_avant_semaine_20_pourcent"": 36, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""a 22 ans (moyenne des étudiants : 20)"", ""n'est pas boursier""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 6"", ""messages_recents"": [{""semaine"": 4, ""texte"": ""J'ai des difficultés financières ce mois-ci.""}]}","Situation : 36% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Âgé de 22 ans (moyenne : 20).
+- Pas boursier.
+Messages récents : J'ai des difficultés financières ce mois-ci.
+Suggestion : Proposer un entretien pour aborder les difficultés financières et envisager des solutions.",[]
+HZ94615,"{""identifiant"": ""HZ94615"", ""filiere"": ""Droit"", ""risque_decrochage_avant_semaine_20_pourcent"": 53, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""note au bac de 10.6/20 (moyenne des étudiants : 12.7)"", ""n'est pas boursier""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""non"", ""messages_recents"": []}","Situation : [HZ94615] est à 53% au-dessus du risque de décrochage avant 20 semaines.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Note au bac inférieure à la moyenne.
+- Pas boursier.
+Messages récents : Aucun message récent.
+Suggestion : Proposer un entretien pour aborder les difficultés rencontrées et envisager la possibilité de bénéficier du tutorat.",[]
+HZ17675,"{""identifiant"": ""HZ17675"", ""filiere"": ""Informatique"", ""risque_decrochage_avant_semaine_20_pourcent"": 38, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""a 23 ans (moyenne des étudiants : 20)"", ""note au bac de 11.4/20 (moyenne des étudiants : 12.7)"", ""n'est pas boursier""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""non"", ""messages_recents"": [{""semaine"": 9, ""texte"": ""Je voudrais changer de groupe de TD.""}]}","Situation : 38% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Âgé de 23 ans, soit 3 ans de plus que la moyenne.
+- Note au bac de 11.4/20, soit 1.3 de moins que la moyenne.
+- Pas boursier.
+Messages récents : Demande de changement de groupe de TD.
+Suggestion : Proposer un entretien pour aborder ces facteurs de risque.",[1.3]
+HZ79370,"{""identifiant"": ""HZ79370"", ""filiere"": ""Communication"", ""risque_decrochage_avant_semaine_20_pourcent"": 49, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""note au bac de 10.6/20 (moyenne des étudiants : 12.7)"", ""n'est pas boursier""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""non"", ""messages_recents"": []}","Situation : 49% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Note au bac inférieure à la moyenne.
+- Pas boursier.
+Messages récents : Aucun message récent.
+Suggestion : Proposer un entretien pour aborder les facteurs de risque et envisager la mise en place d'un tutorat.",[]
+HZ51391,"{""identifiant"": ""HZ51391"", ""filiere"": ""Génie civil"", ""risque_decrochage_avant_semaine_20_pourcent"": 44, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""note au bac de 10.3/20 (moyenne des étudiants : 12.7)"", ""a 22 ans (moyenne des étudiants : 20)""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""non"", ""messages_recents"": [{""semaine"": 27, ""texte"": ""J'ai des difficultés financières ce mois-ci.""}]}","Situation : 44% de risque de décrochage avant 20 semaines.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Note au bac inférieure à la moyenne des étudiants.
+- Âgé de 22 ans, plus jeune que la moyenne.
+Messages récents : J'ai des difficultés financières ce mois-ci.
+Suggestion : Proposer un entretien pour aborder les difficultés financières et envisager un soutien en cas de besoin.",[]
+HZ85417,"{""identifiant"": ""HZ85417"", ""filiere"": ""Informatique"", ""risque_decrochage_avant_semaine_20_pourcent"": 47, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""habite à 107 km du campus"", ""note au bac de 12.0/20 (moyenne des étudiants : 12.7)""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 8"", ""messages_recents"": [{""semaine"": 7, ""texte"": ""Je pense arrêter, je ne vois plus l'intérêt.""}]}","Situation : 47% de risque de décrochage avant 20 semaines.
+Points d'attention : exerce un emploi en parallèle, habite loin du campus (107 km), note au bac inférieure à la moyenne.
+Messages récents : ""Je pense arrêter, je ne vois plus l'intérêt.""
+Suggestion : Proposer un entretien avec le conseiller pédagogique pour discuter de ses sentiments et envisager des solutions.",[]
+HZ66414,"{""identifiant"": ""HZ66414"", ""filiere"": ""Gestion"", ""risque_decrochage_avant_semaine_20_pourcent"": 45, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""note au bac de 10.1/20 (moyenne des étudiants : 12.7)"", ""habite à 55 km du campus"", ""n'est pas boursier""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 9"", ""messages_recents"": []}","Situation : 45% de risque de décrochage avant 20 semaines.
+Points d'attention : 
+- Note au bac inférieure à 13/20
+- Distance de 55 km du campus
+- Pas boursier
+
+Messages récents : Aucun message récent
+
+Suggestion : Proposer un entretien pour aborder ces facteurs de risque.",[13.0]
+HZ52378,"{""identifiant"": ""HZ52378"", ""filiere"": ""Informatique"", ""risque_decrochage_avant_semaine_20_pourcent"": 32, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""note au bac de 10.2/20 (moyenne des étudiants : 12.7)"", ""a 21 ans (moyenne des étudiants : 20)"", ""habite à 16 km du campus""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 6"", ""messages_recents"": [{""semaine"": 24, ""texte"": ""Le transport me prend trop de temps, je rate des cours.""}, {""semaine"": 25, ""texte"": ""Je n'ai pas trouvé le support du cours sur la plateforme.""}]}","Situation : [HZ52378] est à 32% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Note au bac inférieure à la moyenne des étudiants.
+- Âge inférieur à la moyenne des étudiants.
+- Distance de résidence proche du campus.
+
+Messages récents : [HZ52378] a manqué des cours en raison du transport et n'a pas trouvé le support du cours.
+
+Suggestion : Proposer un entretien pour discuter de la distance de résidence et de la gestion du temps.",[]
+HZ27984,"{""identifiant"": ""HZ27984"", ""filiere"": ""Droit"", ""risque_decrochage_avant_semaine_20_pourcent"": 37, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""a 23 ans (moyenne des étudiants : 20)"", ""note au bac de 11.6/20 (moyenne des étudiants : 12.7)""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 8"", ""messages_recents"": []}","Situation : 37% de risque de décrochage avant 2 semaines.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Âgé de 23 ans (moyenne : 20 ans).
+- Note au bac de 11.6/20 (moyenne : 12.7).
+
+Messages récents : Aucun message récent.
+
+Suggestion : Proposer un entretien pour aborder les contraintes liées à l'emploi en parallèle et soutenir l'étudiant dans la gestion de son temps.",[]
+HZ91183,"{""identifiant"": ""HZ91183"", ""filiere"": ""Gestion"", ""risque_decrochage_avant_semaine_20_pourcent"": 33, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""note au bac de 10.2/20 (moyenne des étudiants : 12.7)"", ""n'est pas boursier"", ""habite à 19 km du campus""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 7"", ""messages_recents"": [{""semaine"": 11, ""texte"": ""Tout se passe bien, je suis à jour dans mes cours.""}, {""semaine"": 20, ""texte"": ""J'ai bien compris le dernier chapitre.""}]}","Situation : 33% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Note au bac inférieure à la moyenne des étudiants.
+- Pas boursier.
+- Habite à 19 km du campus.
+Messages récents : Aucun message récent.
+Suggestion : Proposer un entretien pour aborder les facteurs de risque et discuter de la gestion de son temps.",[]
+HZ89799,"{""identifiant"": ""HZ89799"", ""filiere"": ""Informatique"", ""risque_decrochage_avant_semaine_20_pourcent"": 46, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""a 22 ans (moyenne des étudiants : 20)"", ""note au bac de 11.9/20 (moyenne des étudiants : 12.7)""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""non"", ""messages_recents"": [{""semaine"": 16, ""texte"": ""Je suis découragé après les notes du partiel.""}]}","Situation : 46% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Âgé de 22 ans (moyenne : 20 ans).
+- Note au bac de 11.9/20 (moyenne : 12.7).
+
+Messages récents : 
+- ""Je suis découragé après les notes du partiel.""
+
+Suggestion : 
+Proposer un entretien pour aborder les difficultés rencontrées et envisager des soutiens adaptés.",[]
+HZ20032,"{""identifiant"": ""HZ20032"", ""filiere"": ""Droit"", ""risque_decrochage_avant_semaine_20_pourcent"": 47, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""a 25 ans (moyenne des étudiants : 20)"", ""note au bac de 11.0/20 (moyenne des étudiants : 12.7)""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 3"", ""messages_recents"": [{""semaine"": 9, ""texte"": ""Je voudrais changer de groupe de TD.""}]}","Situation : 47% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Âgé de 25 ans (moyenne : 20).
+- Note au bac de 11.0/20 (moyenne : 12.7).
+
+Messages récents : Demande de changement de groupe de TD.
+
+Suggestion : Proposer un entretien pour aborder les facteurs de risque et envisager des soutiens adaptés.",[]
+HZ54368,"{""identifiant"": ""HZ54368"", ""filiere"": ""Gestion"", ""risque_decrochage_avant_semaine_20_pourcent"": 43, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""habite à 112 km du campus"", ""note au bac de 11.3/20 (moyenne des étudiants : 12.7)"", ""n'est pas boursier""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 5"", ""messages_recents"": [{""semaine"": 29, ""texte"": ""Je n'ai pas trouvé le support du cours sur la plateforme.""}]}","Situation : 43% de risque de décrochage avant 20 semaines.
+Points d'attention : habite à 112 km du campus, note au bac de 11.3/20, n'est pas boursier.
+Messages récents : Aucun message récent.
+Suggestion : Proposer un entretien pour aborder les difficultés rencontrées avec le support du cours.",[]
+HZ90952,"{""identifiant"": ""HZ90952"", ""filiere"": ""Droit"", ""risque_decrochage_avant_semaine_20_pourcent"": 33, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""note au bac de 11.2/20 (moyenne des étudiants : 12.7)"", ""a 22 ans (moyenne des étudiants : 20)"", ""n'est pas boursier""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 4"", ""messages_recents"": []}","Situation : [Risque de décrochage de 33%].
+Points d'attention : 
+- Note au bac inférieure à la moyenne des étudiants.
+- Âge supérieur à la moyenne des étudiants.
+- Pas boursier.
+
+Messages récents : Aucun message récent.
+
+Suggestion : Proposer un entretien pour aborder ces facteurs de risque et évaluer les moyens d'optimiser son parcours académique.",[]
+HZ66443,"{""identifiant"": ""HZ66443"", ""filiere"": ""Génie civil"", ""risque_decrochage_avant_semaine_20_pourcent"": 39, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""note au bac de 10.7/20 (moyenne des étudiants : 12.7)"", ""a 21 ans (moyenne des étudiants : 20)""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 7"", ""messages_recents"": [{""semaine"": 15, ""texte"": ""Est-ce que le devoir est à rendre vendredi ?""}]}","Situation : 39% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Note au bac de 10.7/20.
+- Âgé de 21 ans.
+
+Messages récents : Aucun message récent.
+
+Suggestion : Proposer un entretien pour aborder les contraintes liées à l'emploi en parallèle et les difficultés d'accompagnement.",[]
+HZ22590,"{""identifiant"": ""HZ22590"", ""filiere"": ""Gestion"", ""risque_decrochage_avant_semaine_20_pourcent"": 32, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""note au bac de 10.6/20 (moyenne des étudiants : 12.7)"", ""n'est pas boursier"", ""a 21 ans (moyenne des étudiants : 20)""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""non"", ""messages_recents"": [{""semaine"": 20, ""texte"": ""Je travaille le soir et je suis épuisé. Je suis [NOM], appelez-moi au [TELEPHONE].""}]}","Situation : 32% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Note au bac inférieure à la moyenne des étudiants.
+- Pas boursier.
+- Âge supérieur à la moyenne des étudiants.
+Messages récents : [NOM] travaille le soir et est épuisé, appelé au [TELEPHONE].
+Suggestion : Proposer un entretien avec le conseiller pédagogique pour discuter de la gestion de son emploi du temps et envisager un tutorat si nécessaire.",[]
+HZ57255,"{""identifiant"": ""HZ57255"", ""filiere"": ""Informatique"", ""risque_decrochage_avant_semaine_20_pourcent"": 34, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""habite à 24 km du campus"", ""n'est pas boursier""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""non"", ""messages_recents"": [{""semaine"": 19, ""texte"": ""Est-ce que le devoir est à rendre vendredi ?""}]}","Situation : 34% de risque de décrochage avant 20 semaines.
+Points d'attention : exerce un emploi en parallèle, habite à 24 km du campus, n'est pas boursier.
+Messages récents : Est-ce que le devoir est à rendre vendredi ?
+Suggestion : Proposer un entretien pour aborder les facteurs de risque et envisager des solutions adaptées.",[]
+HZ20383,"{""identifiant"": ""HZ20383"", ""filiere"": ""Informatique"", ""risque_decrochage_avant_semaine_20_pourcent"": 39, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""exerce un emploi en parallèle"", ""note au bac de 10.8/20 (moyenne des étudiants : 12.7)"", ""inscrit en Informatique""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 3"", ""messages_recents"": [{""semaine"": 14, ""texte"": ""Est-ce que le devoir est à rendre vendredi ?""}]}","Situation : 39% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Note au bac inférieure à la moyenne des étudiants.
+- Inscrit en Informatique.
+
+Messages récents : Aucun message récent.
+
+Suggestion : Proposer un entretien avec l'étudiant pour aborder ses difficultés d'organisation et son emploi en parallèle.",[]
+HZ41908,"{""identifiant"": ""HZ41908"", ""filiere"": ""Informatique"", ""risque_decrochage_avant_semaine_20_pourcent"": 38, ""seuil_alerte_pourcent"": 31, ""facteurs_de_risque"": [""note au bac de 10.5/20 (moyenne des étudiants : 12.7)"", ""n'est pas boursier"", ""habite à 21 km du campus""], ""periodes_sensibles_de_l_annee"": ""semaines 4 à 7 et semaines 15 à 16"", ""tutorat"": ""oui, depuis la semaine 3"", ""messages_recents"": []}","Situation : 38% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Note au bac inférieure à la moyenne des étudiants.
+- Pas boursier.
+- Habite à 21 km du campus.
+Messages récents : Aucun message récent.
+Suggestion : Proposer un entretien pour aborder ces facteurs de risque.",[]
