@@ -136,3 +136,11 @@ Les valeurs manquantes augmentent pour etudiants et tutorat car les valeurs impo
 2. **Issue réelle à 20 semaines** : décroché au plus tard en semaine 20 (1), encore suivi après la semaine 20 (0). Les 41 étudiants censurés avant la semaine 20 (issue inconnue) sont exclus du calcul des faux positifs et de la sensibilité.
 3. **Effet du tutorat par sous-groupe** : même chaîne que CA-04 (landmark 8, score de propension, support commun, IPTW), refaite séparément chez les boursiers et les non-boursiers, sans la variable boursier dans le score (elle est constante dans chaque groupe).
 4. **Comparaison des deux HR** : test z sur le logarithme des HR, avec les erreurs types déduites des IC 95 % (p = 0,33).
+
+## Décisions d'analyse : fiches d'alerte LLM (LL-01, LL-02)
+
+1. **Étudiants alertés** : les 25 % les plus à risque de la cohorte 2025 selon le Cox entraîné sur 2024 (586 étudiants, risque à 20 semaines d'au moins 31 %).
+2. **Facteurs affichés** : contribution de chaque variable au risque de l'étudiant (coefficient du Cox × écart à la moyenne de 2024) ; les 3 plus fortes qui augmentent le risque. À partir de la version 2, seules 5 variables utiles au conseiller sont gardées (emploi, note du bac, distance, âge, bourse) : le genre et la filière sont exclus, pour ne pas présenter une caractéristique personnelle comme un problème.
+3. **Messages** : les 3 derniers messages de l'étudiant, déjà pseudonymisés (DA-05). Le LLM est local (Ollama, qwen2.5:3b) : aucune donnée ne quitte l'ordinateur.
+4. **Version finale (v3)** : chiffres, facteurs, tutorat et suggestion écrits par des règles fixes ; le LLM ne résume que les messages, et il n'est pas appelé s'il n'y a pas de message.
+5. **Contrôle automatique** : aucun chiffre, aucune étiquette entre crochets, aucun message ni consigne recopiés dans le résumé.

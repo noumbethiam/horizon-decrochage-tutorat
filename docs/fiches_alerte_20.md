@@ -32,13 +32,10 @@ Chiffres inventés : []
 
 ## HZ94615
 
-Situation : [HZ94615] est à 53% au-dessus du risque de décrochage avant 20 semaines.
-Points d'attention : 
-- Exerce un emploi en parallèle.
-- Note au bac inférieure à la moyenne.
-- Pas boursier.
+Situation : [HZ94615] est à 53% de risque de décrochage avant la semaine 20.
+Points d'attention : [HZ94615] exerce un emploi en parallèle, obtient une moyenne de 10.6/20 au bac et n'est pas boursier.
 Messages récents : Aucun message récent.
-Suggestion : Proposer un entretien pour aborder les difficultés rencontrées et envisager la possibilité de bénéficier du tutorat.
+Suggestion : Proposer un entretien pour aborder ces facteurs de risque.
 
 Chiffres inventés : []
 
@@ -60,13 +57,10 @@ Chiffres inventés : [1.3]
 
 ## HZ79370
 
-Situation : 49% de risque de décrochage avant la semaine 20.
-Points d'attention : 
-- Exerce un emploi en parallèle.
-- Note au bac inférieure à la moyenne.
-- Pas boursier.
+Situation : [HZ79370] est à 49% au-dessus du seuil d'alerte de 31%.
+Points d'attention : [HZ79370] exerce un emploi en parallèle, a une moyenne de bac de 10.6/20 et n'est pas boursier.
 Messages récents : Aucun message récent.
-Suggestion : Proposer un entretien pour aborder les facteurs de risque et envisager la mise en place d'un tutorat.
+Suggestion : Proposer un entretien pour aborder les difficultés rencontrées et envisager la possibilité de bénéficier du tutorat.
 
 Chiffres inventés : []
 
@@ -74,13 +68,15 @@ Chiffres inventés : []
 
 ## HZ51391
 
-Situation : 44% de risque de décrochage avant 20 semaines.
+Situation : 44% de risque de décrochage avant la semaine 20.
 Points d'attention : 
 - Exerce un emploi en parallèle.
-- Note au bac inférieure à la moyenne des étudiants.
-- Âgé de 22 ans, plus jeune que la moyenne.
+- Note au bac de 10.3/20.
+- Âgé de 22 ans.
+
 Messages récents : J'ai des difficultés financières ce mois-ci.
-Suggestion : Proposer un entretien pour aborder les difficultés financières et envisager un soutien en cas de besoin.
+
+Suggestion : Proposer un entretien pour aborder ces facteurs de risque et envisager des soutiens adaptés.
 
 Chiffres inventés : []
 
@@ -88,10 +84,13 @@ Chiffres inventés : []
 
 ## HZ85417
 
-Situation : 47% de risque de décrochage avant 20 semaines.
-Points d'attention : exerce un emploi en parallèle, habite loin du campus (107 km), note au bac inférieure à la moyenne.
+Situation : 47% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Habite à 107 km du campus.
+- Note au bac de 12.0/20.
 Messages récents : "Je pense arrêter, je ne vois plus l'intérêt."
-Suggestion : Proposer un entretien avec le conseiller pédagogique pour discuter de ses sentiments et envisager des solutions.
+Suggestion : Proposer un entretien pour aborder les difficultés rencontrées.
 
 Chiffres inventés : []
 
@@ -99,14 +98,12 @@ Chiffres inventés : []
 
 ## HZ66414
 
-Situation : 45% de risque de décrochage avant 20 semaines.
+Situation : [HZ66414] est à 45% de risque de décrocher avant la semaine 20.
 Points d'attention : 
-- Note au bac inférieure à 13/20
-- Distance de 55 km du campus
-- Pas boursier
-
-Messages récents : Aucun message récent
-
+- Note au bac inférieure à 13/20.
+- Distance de 55 km du campus.
+- Pas boursier.
+Messages récents : Aucun message récent.
 Suggestion : Proposer un entretien pour aborder ces facteurs de risque.
 
 Chiffres inventés : [13.0]
@@ -119,11 +116,9 @@ Situation : [HZ52378] est à 32% de risque de décrochage avant la semaine 20.
 Points d'attention : 
 - Note au bac inférieure à la moyenne des étudiants.
 - Âge inférieur à la moyenne des étudiants.
-- Distance de résidence proche du campus.
-
-Messages récents : [HZ52378] a manqué des cours en raison du transport et n'a pas trouvé le support du cours.
-
-Suggestion : Proposer un entretien pour discuter de la distance de résidence et de la gestion du temps.
+- Distance de logement à l'endroit de l'Institut Horizon.
+Messages récents : Le transport le prend trop de temps, [HZ52378] rate des cours.
+Suggestion : Proposer un entretien pour discuter de la gestion du temps et de la planification des cours.
 
 Chiffres inventés : []
 
@@ -134,8 +129,8 @@ Chiffres inventés : []
 Situation : 37% de risque de décrochage avant 2 semaines.
 Points d'attention : 
 - Exerce un emploi en parallèle.
-- Âgé de 23 ans (moyenne : 20 ans).
-- Note au bac de 11.6/20 (moyenne : 12.7).
+- Âgé de 23 ans (contre 20 pour la moyenne).
+- Note au bac de 11.6/20 (contre 12.7 pour la moyenne).
 
 Messages récents : Aucun message récent.
 
@@ -153,7 +148,7 @@ Points d'attention :
 - Pas boursier.
 - Habite à 19 km du campus.
 Messages récents : Aucun message récent.
-Suggestion : Proposer un entretien pour aborder les facteurs de risque et discuter de la gestion de son temps.
+Suggestion : Proposer un entretien pour aborder les facteurs de risque et évaluer les moyens d'optimiser la participation à l'apprentissage.
 
 Chiffres inventés : []
 
@@ -161,17 +156,10 @@ Chiffres inventés : []
 
 ## HZ89799
 
-Situation : 46% de risque de décrochage avant la semaine 20.
-Points d'attention : 
-- Exerce un emploi en parallèle.
-- Âgé de 22 ans (moyenne : 20 ans).
-- Note au bac de 11.9/20 (moyenne : 12.7).
-
-Messages récents : 
-- "Je suis découragé après les notes du partiel."
-
-Suggestion : 
-Proposer un entretien pour aborder les difficultés rencontrées et envisager des soutiens adaptés.
+Situation : 46% des étudiants sont à risque de décrochage avant la semaine 20.
+Points d'attention : Exerce un emploi en parallèle, âgé de 22 ans, note au bac de 11.9/20.
+Messages récents : "Je suis découragé après les notes du partiel."
+Suggestion : Proposer un entretien pour aborder ses sources de découragement et envisager des soutiens complémentaires.
 
 Chiffres inventés : []
 
@@ -179,15 +167,10 @@ Chiffres inventés : []
 
 ## HZ20032
 
-Situation : 47% de risque de décrochage avant la semaine 20.
-Points d'attention : 
-- Exerce un emploi en parallèle.
-- Âgé de 25 ans (moyenne : 20).
-- Note au bac de 11.0/20 (moyenne : 12.7).
-
-Messages récents : Demande de changement de groupe de TD.
-
-Suggestion : Proposer un entretien pour aborder les facteurs de risque et envisager des soutiens adaptés.
+Situation : 47% de risque de décrochage avant 2 semaines.
+Points d'attention : Exerce un emploi en parallèle, âgé de 25 ans, note au bac de 11.0/20.
+Messages récents : Demande de changer de groupe de TD.
+Suggestion : Proposer un entretien pour aborder les facteurs de risque et envisager des soutiens complémentaires.
 
 Chiffres inventés : []
 
@@ -195,7 +178,7 @@ Chiffres inventés : []
 
 ## HZ54368
 
-Situation : 43% de risque de décrochage avant 20 semaines.
+Situation : 43% de risque de décrochage avant la semaine 20.
 Points d'attention : habite à 112 km du campus, note au bac de 11.3/20, n'est pas boursier.
 Messages récents : Aucun message récent.
 Suggestion : Proposer un entretien pour aborder les difficultés rencontrées avec le support du cours.
@@ -206,15 +189,13 @@ Chiffres inventés : []
 
 ## HZ90952
 
-Situation : [Risque de décrochage de 33%].
+Situation : [HZ90952] est à 33% de risque de décrochage avant la semaine 20.
 Points d'attention : 
 - Note au bac inférieure à la moyenne des étudiants.
 - Âge supérieur à la moyenne des étudiants.
 - Pas boursier.
-
 Messages récents : Aucun message récent.
-
-Suggestion : Proposer un entretien pour aborder ces facteurs de risque et évaluer les moyens d'optimiser son parcours académique.
+Suggestion : Proposer un entretien avec le conseiller pédagogique pour aborder ces facteurs de risque.
 
 Chiffres inventés : []
 
@@ -230,7 +211,7 @@ Points d'attention :
 
 Messages récents : Aucun message récent.
 
-Suggestion : Proposer un entretien pour aborder les contraintes liées à l'emploi en parallèle et les difficultés d'accompagnement.
+Suggestion : Proposer un entretien pour aborder les contraintes liées à l'emploi en parallèle et discuter des difficultés rencontrées avec le devoir.
 
 Chiffres inventés : []
 
@@ -244,7 +225,7 @@ Points d'attention :
 - Pas boursier.
 - Âge supérieur à la moyenne des étudiants.
 Messages récents : [NOM] travaille le soir et est épuisé, appelé au [TELEPHONE].
-Suggestion : Proposer un entretien avec le conseiller pédagogique pour discuter de la gestion de son emploi du temps et envisager un tutorat si nécessaire.
+Suggestion : Proposer un entretien avec le conseiller pédagogique pour discuter de son emploi du temps et envisager un tutorat.
 
 Chiffres inventés : []
 
@@ -252,10 +233,13 @@ Chiffres inventés : []
 
 ## HZ57255
 
-Situation : 34% de risque de décrochage avant 20 semaines.
-Points d'attention : exerce un emploi en parallèle, habite à 24 km du campus, n'est pas boursier.
-Messages récents : Est-ce que le devoir est à rendre vendredi ?
-Suggestion : Proposer un entretien pour aborder les facteurs de risque et envisager des solutions adaptées.
+Situation : 34% de risque de décrochage avant la semaine 20.
+Points d'attention : 
+- Exerce un emploi en parallèle.
+- Habite à 24 km du campus.
+- N'est pas boursier.
+Messages récents : Aucun message récent.
+Suggestion : Proposer un entretien pour aborder les facteurs de risque et envisager des solutions pour améliorer la situation.
 
 Chiffres inventés : []
 
@@ -271,7 +255,7 @@ Points d'attention :
 
 Messages récents : Aucun message récent.
 
-Suggestion : Proposer un entretien avec l'étudiant pour aborder ses difficultés d'organisation et son emploi en parallèle.
+Suggestion : Proposer un entretien pour aborder les difficultés rencontrées et envisager des soutiens complémentaires.
 
 Chiffres inventés : []
 
@@ -279,7 +263,7 @@ Chiffres inventés : []
 
 ## HZ41908
 
-Situation : 38% de risque de décrochage avant la semaine 20.
+Situation : [HZ41908] est à 38% de risque de décrochage avant la semaine 20, au-delà du seuil d'alerte de 31%.
 Points d'attention : 
 - Note au bac inférieure à la moyenne des étudiants.
 - Pas boursier.
