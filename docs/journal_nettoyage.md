@@ -129,3 +129,10 @@ Les valeurs manquantes augmentent pour etudiants et tutorat car les valeurs impo
 2. **Variantes testées** : landmark à la semaine 12, règles des 3 et 5 semaines (colonnes T_k3/E_k3 et T_k5/E_k5), poids tronqués aux 1er et 99e percentiles, ajustement sur les 14 variables dans le Cox pondéré (doublement robuste).
 3. **Intervalles de confiance** des variantes : méthode robuste (sandwich) de lifelines, plus rapide que le bootstrap ; l'IC de référence reste celui du bootstrap (CA-04).
 4. **E-value** : formule de VanderWeele et Ding pour un HR avec un événement fréquent (plus de 15 %), en convertissant d'abord le HR en risque relatif. Valeur de 1,73 pour l'estimation, et de 1,33 pour la borne de l'IC la plus proche de 1.
+
+## Décisions d'analyse : équité (SV-05)
+
+1. **Règle d'alerte** : les 25 % d'étudiants de la cohorte 2025 les plus à risque de décrocher avant la semaine 20, selon le Cox entraîné sur 2024 (seuil : 30,7 %). C'est un choix de capacité de suivi, à discuter avec la direction.
+2. **Issue réelle à 20 semaines** : décroché au plus tard en semaine 20 (1), encore suivi après la semaine 20 (0). Les 41 étudiants censurés avant la semaine 20 (issue inconnue) sont exclus du calcul des faux positifs et de la sensibilité.
+3. **Effet du tutorat par sous-groupe** : même chaîne que CA-04 (landmark 8, score de propension, support commun, IPTW), refaite séparément chez les boursiers et les non-boursiers, sans la variable boursier dans le score (elle est constante dans chaque groupe).
+4. **Comparaison des deux HR** : test z sur le logarithme des HR, avec les erreurs types déduites des IC 95 % (p = 0,33).

@@ -1,0 +1,5 @@
+Variable,Groupe,Étudiants,C-index,Taux d'alerte,Faux positifs,Sensibilité
+genre,F,1048,0.6395,0.2271,0.1811,0.371
+genre,M,1294,0.6359,0.2689,0.2213,0.4094
+boursier,Non,1363,0.6294,0.3338,0.2862,0.465
+boursier,Oui,979,0.6329,0.1338,0.0963,0.2701
