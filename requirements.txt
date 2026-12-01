@@ -1,0 +1,9 @@
+pandas==2.3.3
+numpy==2.5.5
+lifelines==0.30.3
+scikit-survival==0.28.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+ollama==0.6.3
+streamlit==1.67.0
+plotly==7.2.0

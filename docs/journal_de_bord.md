@@ -101,3 +101,12 @@
 - La carte DA-01 n'avait ni description ni commit : les dates ont été retrouvées dans l'historique Trello, puis la carte a été complétée.
 
 **Heures** : de 16 h 15 à 19 h 28, soit 3 h 13 .
+
+30/11 – Début – Fin : 01/12 00:58
+
+Fait : SV-05 (équité), LL-01 et LL-02 (fiches LLM v1 → v3), maquette du tableau de bord,
+DB-01 (application Streamlit + Plotly faite avec Claude Code), relecture de l'app sur captures.
+Rédaction : document sprint 2, rapport technique, note de synthèse, support de soutenance.
+Difficultés : Ollama non reconnu (réglé en redémarrant VS Code), installation de Claude Code (PATH).
+Décision : réduire le rôle du LLM au seul résumé des messages (v3) pour éviter les chiffres inventés.
+Prochaine fois : corrections de l'app, commit DB-01, DO-01, GP-06, compléter les [__].

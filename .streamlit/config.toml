@@ -1,0 +1,12 @@
+# Thème « horizon » du tableau de bord (lu par Streamlit au lancement
+# depuis la racine du projet : streamlit run app/app.py)
+[theme]
+base = "light"
+primaryColor = "#35255F"
+backgroundColor = "#F1E8DA"
+secondaryBackgroundColor = "#FFFCF7"
+textColor = "#24212B"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
