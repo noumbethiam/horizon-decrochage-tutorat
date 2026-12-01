@@ -21,7 +21,7 @@ import horizon as hz  # noqa: E402
 # 1. Configuration et couleurs du thème « horizon »
 # ---------------------------------------------------------------------------
 st.set_page_config(page_title="Horizon · Tableau de bord", page_icon="🌅",
-                   layout="wide", initial_sidebar_state="collapsed")
+                   layout="wide", initial_sidebar_state="expanded")
 
 CREME, CARTE, BORDURE = "#F1E8DA", "#FFFCF7", "#E4D6C1"
 VIOLET, ORANGE, VERT, LAVANDE, TEXTE = "#35255F", "#B44A33", "#0B6646", "#A79CC9", "#24212B"
@@ -47,7 +47,6 @@ CSS = """
 .stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] p { font-size: 0.9rem; }
 header[data-testid="stHeader"] { background: transparent; }
 .block-container { padding-top: 1.2rem; max-width: 1250px; }
-[data-testid="stSidebar"], [data-testid="collapsedControl"] { display: none; }
 
 /* En-tête coucher de soleil */
 .entete { position: relative; overflow: hidden; border-radius: 22px; height: 250px;
@@ -61,8 +60,26 @@ header[data-testid="stHeader"] { background: transparent; }
 .entete .nom { font-family: 'Sora', sans-serif; font-weight: 800; font-size: 3.4rem; letter-spacing: 0.18em;
   color: #FFFCF7; line-height: 1.15; text-shadow: 0 2px 18px rgba(43,29,87,0.45); }
 
-/* Menu */
-.st-key-menu button { border-radius: 999px; font-family: 'Sora', sans-serif; font-weight: 600; }
+/* Menu dans la barre latérale : fond crème clair, page active en violet foncé
+   (texte crème, liseré orange), autres pages en texte violet foncé. Les couleurs
+   sont fixées explicitement pour que le texte reste toujours lisible. */
+[data-testid="stSidebar"] { background: #FFFCF7; border-right: 1px solid #E4D6C1; }
+.menu-titre { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 1.15rem; color: #35255F;
+  letter-spacing: 0.12em; text-transform: uppercase; margin: 0.2rem 0 0.2rem 0; }
+.menu-titre span { color: #B44A33; }
+.menu-trait { height: 4px; width: 56px; border-radius: 4px; margin-bottom: 1rem;
+  background: linear-gradient(90deg, #B44A33 0 50%, #0B6646 50% 100%); }
+.st-key-menu button { border-radius: 12px; justify-content: flex-start; padding: 0.65rem 0.9rem;
+  border: 1px solid #E4D6C1; border-left: 6px solid #E4D6C1; background: #F1E8DA; }
+.st-key-menu button p { font-family: 'Sora', sans-serif !important; font-weight: 600; font-size: 1rem;
+  color: #35255F !important; text-align: left; }
+.st-key-menu button:hover { border-color: #0B6646; border-left-color: #0B6646; background: #E3EFE9; }
+.st-key-menu button:hover p { color: #0B6646 !important; }
+.st-key-menu button[data-testid="stBaseButton-primary"],
+.st-key-menu button[data-testid="stBaseButton-primary"]:hover,
+.st-key-menu button[data-testid="stBaseButton-primary"]:focus {
+  background: #35255F; border-color: #35255F; border-left-color: #B44A33; }
+.st-key-menu button[data-testid="stBaseButton-primary"] p { color: #FFFCF7 !important; }
 [data-testid="stBaseButton-primary"] p { color: #FFFCF7 !important; }
 
 /* Cartes */
@@ -566,11 +583,14 @@ def main():
     st.markdown(ENTETE, unsafe_allow_html=True)
     st.session_state.setdefault("page", PAGES[0])
 
-    with st.container(key="menu"):
-        colonnes = st.columns(len(PAGES))
-        for col, nom in zip(colonnes, PAGES):
-            col.button(nom, width="stretch", on_click=aller_a, args=(nom,),
-                       type="primary" if st.session_state.page == nom else "secondary")
+    # Menu de navigation dans la barre latérale (mêmes 4 pages, même ordre)
+    with st.sidebar:
+        st.markdown('<div class="menu-titre">Horizon <span>·</span> Menu</div><div class="menu-trait"></div>',
+                    unsafe_allow_html=True)
+        with st.container(key="menu"):
+            for nom in PAGES:
+                st.button(nom, width="stretch", on_click=aller_a, args=(nom,),
+                          type="primary" if st.session_state.page == nom else "secondary")
 
     m = modele()
     page = st.session_state.page
